@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Environment / secrets (defensive — none present)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dependencies / build artifacts (future-proofing)
+node_modules/
+.next/
+out/
+coverage/
